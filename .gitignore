@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+font_faces_cache.json
+song/*.mp3
